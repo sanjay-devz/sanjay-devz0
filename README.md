@@ -6,9 +6,9 @@ Create a public repository whose name exactly matches your GitHub username, then
 
 <div align="center">
 
-# Hi, I'm [YOUR NAME] 👋
+# Hi, I'm [SANJAY M] 👋
 
-### [YOUR ROLE] · [YOUR SPECIALTY] · [YOUR LOCATION OR “REMOTE”]
+### Developing intelligent, user-focused applications with Python, AI, and modern web technologies · [Applied AI · Python Development · Web & Mobile Application Development] · [Tamilnadu, India]
 
 I build **[what you build]** that helps **[who it helps]** do **[outcome]**.
 
